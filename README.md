@@ -2,8 +2,6 @@
 
 **English** | [Português](README.pt-BR.md)
 
-[![Build and Tests](https://github.com/GabrielCanarin/GabrielCanarinSalazar_Tests/actions/workflows/node.js.yml/badge.svg)](https://github.com/GabrielCanarin/GabrielCanarinSalazar_Tests/actions/workflows/node.js.yml)
-
 End-to-end tests for the online store of Giassi, a supermarket chain from Santa Catarina, Brazil. Written with Playwright and TypeScript, following the Page Object Model.
 
 ## What is tested
@@ -19,7 +17,7 @@ End-to-end tests for the online store of Giassi, a supermarket chain from Santa 
 - **Page Object Model:** element locators, page actions and test scenarios live in separate layers
 - **Environment config:** base URLs come from a YAML fixture, with QA, HML and PRD switches
 - **Code quality:** ESLint (Airbnb) and Prettier run before the tests
-- **CI:** GitHub Actions runs the suite on every push and keeps the HTML report as an artifact
+- **CI:** a GitHub Actions workflow runs the suite on demand and keeps the HTML report as an artifact
 - **Reports:** HTML report with traces and screenshots of every step
 
 ## Stack
@@ -53,6 +51,8 @@ src/
 ## Notes
 
 The tests run against the live website, so some locators may need updates when the store changes its layout.
+
+> **Status (Dec 2026):** the store's layout has changed since these tests were written, and the current locators time out. Until they are updated, the workflow runs only on demand (Actions → Build and Tests → Run workflow).
 
 ## Credits
 

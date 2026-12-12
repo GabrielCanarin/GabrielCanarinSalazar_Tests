@@ -2,8 +2,6 @@
 
 [English](README.md) | **Português**
 
-[![Build and Tests](https://github.com/GabrielCanarin/GabrielCanarinSalazar_Tests/actions/workflows/node.js.yml/badge.svg)](https://github.com/GabrielCanarin/GabrielCanarinSalazar_Tests/actions/workflows/node.js.yml)
-
 Testes ponta a ponta da loja online do Giassi, rede de supermercados de Santa Catarina. Feitos com Playwright e TypeScript, seguindo o padrão Page Object Model.
 
 ## O que é testado
@@ -19,7 +17,7 @@ Testes ponta a ponta da loja online do Giassi, rede de supermercados de Santa Ca
 - **Page Object Model:** seletores, ações das páginas e cenários de teste ficam em camadas separadas
 - **Configuração por ambiente:** as URLs vêm de um arquivo YAML, com opções para QA, HML e PRD
 - **Qualidade de código:** ESLint (Airbnb) e Prettier rodam antes dos testes
-- **CI:** o GitHub Actions roda a suíte a cada push e guarda o relatório HTML
+- **CI:** um workflow do GitHub Actions roda a suíte sob demanda e guarda o relatório HTML
 - **Relatórios:** relatório HTML com trace e prints de cada etapa
 
 ## Tecnologias
@@ -53,6 +51,8 @@ src/
 ## Observações
 
 Os testes rodam no site real, então alguns seletores podem precisar de ajuste quando a loja muda o layout.
+
+> **Situação (dez/2026):** o layout da loja mudou desde que os testes foram escritos e os seletores atuais estouram o tempo limite. Até serem atualizados, o workflow roda só sob demanda (Actions → Build and Tests → Run workflow).
 
 ## Créditos
 

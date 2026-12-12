@@ -1,9 +1,9 @@
 {
   "name": "playwright-e2e",
   "version": "1.0.0",
-  "description": "E2E tests using MS Playwright",
+  "description": "E2E tests for the Giassi supermarket online store using Playwright and TypeScript",
   "main": "index.js",
-  "author": "ugioni",
+  "author": "Gabriel Canarin Salazar",
   "license": "ISC",
   "devDependencies": {
     "@types/node": "^22.7.5",
@@ -31,7 +31,7 @@
     "format": "prettier --write \"**/**.[jt]s?(x)\"",
     "verify": "prettier --check \"**/**.[jt]s?(x)\"",
     "lint": "npx eslint \"**/**.[jt]s?(x)\"",
-    "scenario": "SET QA=1 && npx playwright test src/scenarios/CadastroDelivery.spec.ts --output artifacts/media --workers 1",
+    "scenario": "cross-env QA=1 npx playwright test src/scenarios/GiassiProduct.spec.ts --output artifacts/media --workers 1",
     "test": "cross-env QA=1 npx playwright test --output artifacts/media --workers 1",
     "show-report": "npx playwright show-report artifacts/report",
     "actions": "npx playwright test --output artifacts/media --workers 1",

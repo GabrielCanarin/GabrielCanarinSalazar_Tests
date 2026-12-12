@@ -1,34 +1,59 @@
-# Playwright E2E
+# E2E Tests · Giassi Supermarket
 
-## GitHub Actions
+**English** | [Português](README.pt-BR.md)
 
-[![Build and Tests](https://github.com/ugioni/playwright-e2e/actions/workflows/node.js.yml/badge.svg?branch=master)](https://github.com/ugioni/playwright-e2e/actions/workflows/node.js.yml)
+[![Build and Tests](https://github.com/GabrielCanarin/GabrielCanarinSalazar_Tests/actions/workflows/node.js.yml/badge.svg)](https://github.com/GabrielCanarin/GabrielCanarinSalazar_Tests/actions/workflows/node.js.yml)
 
-## SonarCloud
+End-to-end tests for the online store of Giassi, a supermarket chain from Santa Catarina, Brazil. Written with Playwright and TypeScript, following the Page Object Model.
 
-[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=ugioni_playwright-e2e&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=ugioni_playwright-e2e)
+## What is tested
 
-## Getting Started
+- Product search by name
+- Category filters, and clearing them
+- Opening a product page
+- Signing up for the offers newsletter
+- Quick shopping list search
 
-In order to execute this project you must follow the steps below:
+## Highlights
 
-1. Install [Node JS](https://nodejs.org/) (version >= 20.x)
-1. Run `npm i --save-dev` to install all the project dependencies
-1. Run `npx playwright install` to install the browsers used by Playwright
-1. Run `npm run ci` to execute the entire test suite
-1. Run `npm run show-report` to visualize the reports
+- **Page Object Model:** element locators, page actions and test scenarios live in separate layers
+- **Environment config:** base URLs come from a YAML fixture, with QA, HML and PRD switches
+- **Code quality:** ESLint (Airbnb) and Prettier run before the tests
+- **CI:** GitHub Actions runs the suite on every push and keeps the HTML report as an artifact
+- **Reports:** HTML report with traces and screenshots of every step
 
-All execution artifacts can be found in `./artifacts`, if you want to remove these files run `npm run clean`.
+## Stack
 
-## Project Structure
-</br>
-<ul>
-    <li>Scenarios: Test scenario mapping</li>
-    <li>Support: Project structure files
-        <ul>
-            <li>Elements: Mapping the elements of each screen</li>
-            <li>Fixtures: Data configuration files</li>
-            <li>Pages: Logic used to perform actions in tests</li>
-        </ul>
-    </li>
-</ul>
+TypeScript · Playwright · Node.js · GitHub Actions · ESLint · Prettier
+
+## Getting started
+
+Requirements: Node.js 20 or newer.
+
+```bash
+npm install
+npx playwright install
+npm run ci          # clean, format, lint and run the whole suite
+npm run show-report # open the HTML report
+```
+
+Test artifacts are saved in `./artifacts`. Run `npm run clean` to remove them.
+
+## Project structure
+
+```
+src/
+├── scenarios/      test scenarios
+└── support/
+    ├── elements/   locators for each screen
+    ├── fixtures/   environment configuration
+    └── pages/      actions used by the tests (Page Objects)
+```
+
+## Notes
+
+The tests run against the live website, so some locators may need updates when the store changes its layout.
+
+## Credits
+
+Built on top of an E2E template by Leandro Ugioni, released under the MIT License.

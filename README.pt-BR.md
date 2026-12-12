@@ -1,4 +1,4 @@
-# Testes E2E · Supermercado Giassi
+# Testes E2E | Supermercado Giassi
 
 [English](README.md) | **Português**
 
@@ -22,7 +22,7 @@ Testes ponta a ponta da loja online do Giassi, rede de supermercados de Santa Ca
 
 ## Tecnologias
 
-TypeScript · Playwright · Node.js · GitHub Actions · ESLint · Prettier
+TypeScript | Playwright | Node.js | GitHub Actions | ESLint | Prettier
 
 ## Como rodar
 

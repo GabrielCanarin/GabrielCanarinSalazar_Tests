@@ -1,4 +1,4 @@
-# E2E Tests · Giassi Supermarket
+# E2E Tests | Giassi Supermarket
 
 **English** | [Português](README.pt-BR.md)
 
@@ -22,7 +22,7 @@ End-to-end tests for the online store of Giassi, a supermarket chain from Santa 
 
 ## Stack
 
-TypeScript · Playwright · Node.js · GitHub Actions · ESLint · Prettier
+TypeScript | Playwright | Node.js | GitHub Actions | ESLint | Prettier
 
 ## Getting started
 
